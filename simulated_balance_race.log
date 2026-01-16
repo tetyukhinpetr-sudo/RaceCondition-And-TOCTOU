@@ -1,0 +1,4 @@
+2026-01-16T21:07:25.715418 | account_balance_1 | deposit | admin | amount=100.0
+2026-01-16T21:07:25.735418 | account_balance_1 | withdraw | user_2000 | amount=50.0
+2026-01-16T21:07:25.740418 | account_balance_1 | withdraw | user_2001 | amount=50.0
+2026-01-16T21:07:25.745418 | account_balance_1 | withdraw | user_2002 | amount=50.0

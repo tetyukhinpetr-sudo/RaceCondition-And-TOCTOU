@@ -1,0 +1,11 @@
+2026-01-15T14:35:21.004 | account_42 | check_balance | user_1001 | 
+2026-01-15T14:35:21.050 | account_42 | withdraw | user_1001 | amount=100
+2026-01-15T14:35:22.100 | account_42 | deposit | user_1001 | amount=50
+2026-01-15T14:35:23.200 | account_43 | check_balance | user_1002 | 
+2026-01-15T14:35:23.250 | account_43 | withdraw | user_1002 | amount=200
+2026-01-15T14:35:24.300 | file_123 | create | user_1003 | 
+2026-01-15T14:35:25.400 | file_123 | check_owner | user_1003 | 
+2026-01-15T14:35:25.450 | file_123 | delete | user_1003 | 
+2026-01-15T14:35:26.500 | account_44 | create | user_1004 | 
+2026-01-15T14:35:27.600 | account_44 | set_status | user_1004 | status=active
+2026-01-15T14:35:28.700 | account_44 | payment | user_1004 | amount=300

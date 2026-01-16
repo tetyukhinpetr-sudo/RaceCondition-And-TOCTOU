@@ -1,0 +1,9 @@
+2026-01-15T14:35:21.000 | account_42 | check_balance | user_1001 | 
+2026-01-15T14:35:21.010 | account_42 | withdraw | user_1001 | amount=100
+2026-01-15T14:35:21.015 | account_42 | withdraw | user_1002 | amount=100
+2026-01-15T14:35:21.020 | account_42 | withdraw | user_1003 | amount=100
+2026-01-15T14:35:22.100 | account_43 | update | user_1004 | field=balance, value=500
+2026-01-15T14:35:22.105 | account_43 | update | user_1005 | field=balance, value=600
+2026-01-15T14:35:23.200 | file_123 | create | user_1006 | 
+2026-01-15T14:35:23.205 | file_123 | delete | user_1007 | 
+2026-01-15T14:35:23.210 | file_123 | delete | user_1008 | 

@@ -1,0 +1,4 @@
+2026-01-16T21:07:25.825418 | file_access_1 | create | user_owner | 
+2026-01-16T21:07:25.875418 | file_access_1 | check_exists | user_owner | 
+2026-01-16T21:07:25.885418 | file_access_1 | delete | user_attacker | 
+2026-01-16T21:07:25.890418 | file_access_1 | read | user_owner | 

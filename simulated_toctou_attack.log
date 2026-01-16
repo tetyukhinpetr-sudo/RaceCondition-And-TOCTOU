@@ -1,0 +1,3 @@
+2026-01-16T21:07:25.600418 | file_toctou_1 | check_owner | user_owner | 
+2026-01-16T21:07:25.610418 | file_toctou_1 | change_owner | user_attacker | new_owner=user_attacker
+2026-01-16T21:07:25.615418 | file_toctou_1 | delete | user_owner | 
